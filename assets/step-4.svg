@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="288" viewBox="0 0 1000 288" role="img" aria-label="External migration">
+<rect width="1000" height="288" rx="18" fill="#081523"/>
+<g font-family="DejaVu Sans, sans-serif" font-weight="bold" text-anchor="middle">
+<text x="64" y="39" fill="#60ccff" font-size="17">04/05</text><text x="500" y="40" fill="white" font-size="23">External migration</text>
+<g transform="translate(134 0)">
+<rect x="-112" y="65" width="224" height="158" rx="15" fill="#102337" stroke="#ff9962"/>
+<g fill="#102337" stroke="#ff9962" stroke-width="3"><path d="M-28 91V120a28 9 0 0 0 56 0V91 M-28 105a28 9 0 0 0 56 0"/><ellipse cy="91" rx="28" ry="9"/></g>
+<text x="0" y="164" fill="white" font-size="23">Firebird</text><text x="0" y="199" fill="#ff9962" font-size="16">FROZEN COPY</text></g>
+<g transform="translate(500 0)">
+<rect x="-112" y="65" width="224" height="158" rx="15" fill="#102337" stroke="#58e2b4"/>
+<g fill="#102337" stroke="#58e2b4" stroke-width="3"><path d="M-26 91L-7 105L-26 119 M-4 91L15 105L-4 119 M18 91L37 105L18 119" stroke-width="6"/></g>
+<text x="0" y="164" fill="white" font-size="23">External tool</text><text x="0" y="199" fill="#58e2b4" font-size="16">MIGRATION</text></g>
+<g transform="translate(866 0)">
+<rect x="-112" y="65" width="224" height="158" rx="15" fill="#102337" stroke="#60ccff"/>
+<g fill="#102337" stroke="#60ccff" stroke-width="3"><path d="M-28 91V120a28 9 0 0 0 56 0V91 M-28 105a28 9 0 0 0 56 0"/><ellipse cy="91" rx="28" ry="9"/></g>
+<text x="0" y="164" fill="white" font-size="23">PostgreSQL</text><text x="0" y="199" fill="#60ccff" font-size="16">INITIAL LOAD</text></g>
+<g transform="translate(317 144)"><text x="0" y="-12" fill="#a2b3c9" font-size="16">read</text><path d="M-58 9H55M42 -1L56 9L42 19" fill="none" stroke="#58e2b4" stroke-width="4" /></g>
+<g transform="translate(683 144)"><text x="0" y="-12" fill="#a2b3c9" font-size="16">copy</text><path d="M-58 9H55M42 -1L56 9L42 19" fill="none" stroke="#58e2b4" stroke-width="4" /></g>
+</g><text x="500" y="270" text-anchor="middle" fill="#58e2b4" font-family="sans-serif" font-size="19">Firebird primary · writes and journaling active</text></svg>

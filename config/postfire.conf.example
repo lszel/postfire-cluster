@@ -1,0 +1,31 @@
+# Use host/port:database for the primary during comparison or the frozen copy during init and verification.
+# For database, use an alias or the full database file path on the Firebird server.
+POSTFIRE_FB_DSN=
+
+# For check-replica, enter the Firebird replica address in host/port:database format.
+# You can leave this field blank after shutting down the replica.
+POSTFIRE_REPLICA_DSN=
+
+# Enter the name of a Firebird account that can read the source tables and required system data.
+# The check-replica command uses the same account to connect to the replica.
+POSTFIRE_FB_USER=
+
+# Enter the password for the Firebird account above without surrounding quotes.
+# For check-replica, the password must work on both Firebird servers.
+POSTFIRE_FB_PASSWORD=
+
+# Enter the target PostgreSQL libpq connection string on one line as space-separated key=value pairs.
+# Include host, port, dbname and user, plus password if you use password authentication.
+POSTFIRE_PG=
+
+# Enter the absolute path to the existing directory that receives sealed Firebird journal segments.
+# Choose a directory where the replicator can read files and delete them after processing.
+POSTFIRE_INBOX=
+
+# Enter the absolute path to an existing writable directory for processed journal segments.
+# Keep the archive and inbox separate and do not nest either directory inside the other.
+POSTFIRE_ARCHIVE=
+
+# For init, enter the sequence number of the first segment to replay as a positive integer.
+# Use the last fully applied segment number plus one only at a verified boundary with no open transactions.
+FIRST_SEGMENT=

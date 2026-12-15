@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="246" viewBox="0 0 1000 246" role="img" aria-label="replication.conf">
+<rect width="1000" height="246" rx="18" fill="#081523"/>
+<g font-family="DejaVu Sans, sans-serif" font-weight="bold" text-anchor="middle">
+<text x="64" y="39" fill="#60ccff" font-size="17">01/05</text><text x="500" y="40" fill="white" font-size="23">replication.conf</text>
+<g transform="translate(134 0)">
+<rect x="-112" y="65" width="224" height="158" rx="15" fill="#102337" stroke="#ff9962"/>
+<g fill="#102337" stroke="#ff9962" stroke-width="3"><path d="M-28 91V120a28 9 0 0 0 56 0V91 M-28 105a28 9 0 0 0 56 0"/><ellipse cy="91" rx="28" ry="9"/></g>
+<text x="0" y="164" fill="white" font-size="23">Firebird</text><text x="0" y="199" fill="#ff9962" font-size="16">PRIMARY</text></g>
+<g transform="translate(500 0)">
+<rect x="-112" y="65" width="224" height="158" rx="15" fill="#102337" stroke="#58e2b4"/>
+<g fill="#102337" stroke="#58e2b4" stroke-width="3"><path d="M-21 81H10L21 92V129H-21Z M-11 97H9 M-11 107H11 M-11 117H6"/></g>
+<text x="0" y="164" fill="white" font-size="23">Journal</text><text x="0" y="199" fill="#58e2b4" font-size="16">INBOX</text></g>
+<g transform="translate(866 0)">
+<rect x="-112" y="65" width="224" height="158" rx="15" fill="#102337" stroke="#ff9962"/>
+<g fill="#102337" stroke="#ff9962" stroke-width="3"><path d="M-28 91V120a28 9 0 0 0 56 0V91 M-28 105a28 9 0 0 0 56 0"/><ellipse cy="91" rx="28" ry="9"/></g>
+<text x="0" y="164" fill="white" font-size="23">Firebird</text><text x="0" y="199" fill="#ff9962" font-size="16">REPLICA</text></g>
+<g transform="translate(317 144)"><text x="0" y="-12" fill="#a2b3c9" font-size="16">archive</text><path d="M-58 9H55M42 -1L56 9L42 19" fill="none" stroke="#58e2b4" stroke-width="4" stroke-dasharray="7 3"/></g>
+<g transform="translate(683 144)"><text x="0" y="-12" fill="#a2b3c9" font-size="16">source</text><path d="M-58 9H55M42 -1L56 9L42 19" fill="none" stroke="#58e2b4" stroke-width="4" stroke-dasharray="7 3"/></g>
+</g></svg>

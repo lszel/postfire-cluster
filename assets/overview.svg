@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="380" viewBox="0 0 1080 380" role="img" aria-labelledby="title desc">
+<title id="title">Postfire Cluster · After cutover</title>
+<desc id="desc">The Firebird primary sends changes to PostgreSQL via Postfire. The old route to the Firebird replica is crossed out.</desc>
+<defs><linearGradient id="flow"><stop stop-color="#ff9957"/><stop offset="0.55" stop-color="#58e2b4"/><stop offset="1" stop-color="#60ccff"/></linearGradient></defs>
+<rect width="1080" height="380" rx="20" fill="#081523"/>
+<g font-family="DejaVu Sans, sans-serif" font-weight="bold">
+<g transform="translate(189 190)">
+<rect x="-158" y="-62" width="316" height="124" rx="20" fill="#102337" stroke="#ff9957" stroke-width="2"/>
+<g transform="translate(-103 0)" stroke="#ff9957" stroke-width="3" fill="none">
+<path d="M-29 -24V24a29 10 0 0 0 58 0V-24 M-29 -8a29 10 0 0 0 58 0 M-29 8a29 10 0 0 0 58 0"/>
+<ellipse cy="-24" rx="29" ry="10" fill="#ff9957" fill-opacity=".2"/></g>
+<text x="-51" y="-4" font-size="26" fill="#f3f8ff">Firebird 5</text>
+<text x="-50" y="26" font-size="16" letter-spacing="1" fill="#ff9957">PRIMARY</text></g>
+<g transform="translate(890 96)">
+<rect x="-158" y="-62" width="316" height="124" rx="20" fill="#102337" stroke="#9bacc2" stroke-width="2"/>
+<g transform="translate(-103 0)" stroke="#9bacc2" stroke-width="3" fill="none">
+<path d="M-29 -24V24a29 10 0 0 0 58 0V-24 M-29 -8a29 10 0 0 0 58 0 M-29 8a29 10 0 0 0 58 0"/>
+<ellipse cy="-24" rx="29" ry="10" fill="#9bacc2" fill-opacity=".2"/></g>
+<text x="-51" y="-4" font-size="26" fill="#f3f8ff">Firebird 5</text>
+<text x="-50" y="26" font-size="16" letter-spacing="1" fill="#9bacc2">REPLAY OFF</text></g>
+<g transform="translate(890 284)">
+<rect x="-158" y="-62" width="316" height="124" rx="20" fill="#102337" stroke="#60ccff" stroke-width="2"/>
+<g transform="translate(-103 0)" stroke="#60ccff" stroke-width="3" fill="none">
+<path d="M-29 -24V24a29 10 0 0 0 58 0V-24 M-29 -8a29 10 0 0 0 58 0 M-29 8a29 10 0 0 0 58 0"/>
+<ellipse cy="-24" rx="29" ry="10" fill="#60ccff" fill-opacity=".2"/></g>
+<text x="-51" y="-4" font-size="26" fill="#f3f8ff">PostgreSQL</text>
+<text x="-50" y="26" font-size="16" letter-spacing="1" fill="#60ccff">TARGET · ACTIVE</text></g>
+<path d="M347 166H380Q402 166 402 144V118Q402 96 424 96H706" stroke="#9bacc2" stroke-width="4" stroke-dasharray="10 8" fill="none"/>
+<path d="M700 85L723 96L700 107Z" fill="#9bacc2"/>
+<circle cx="560" cy="96" r="26" fill="#321d29" stroke="#ff7878" stroke-width="2"/>
+<path d="M548 84L572 108M548 108L572 84" stroke="#ff7878" stroke-width="6" stroke-linecap="round"/>
+<path d="M347 214H380Q402 214 402 236V262Q402 284 424 284H702" stroke="url(#flow)" stroke-width="8" fill="none"/>
+<path d="M695 268L726 284L695 300Z" fill="#60ccff"/>
+<g text-anchor="middle" font-size="18"><text x="560" y="49" fill="#ff9999">STOPPED</text>
+<text x="560" y="260" fill="#58e2b4" font-size="23">Postfire CDC</text>
+<text x="560" y="322" fill="#b9ddf9">Asynchronous replication</text></g></g></svg>
