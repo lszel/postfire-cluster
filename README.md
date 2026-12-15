@@ -10,7 +10,7 @@ Egy régi rendszer modernizálásakor az egyik legijesztőbb kérdés, hogy menn
 
 – Mi lenne, ha egy klaszterbe kötnénk a Firebirdöt és a PostgreSQL-t?<br>
 – De hát az két különböző adatbázis! Ez lehetetlen!<br>
-– **Fogd meg a söröm!** 🍺
+– **Fogd meg a söröm!**
 
 Átálláskor a Firebird replika helyét a PostgreSQL veszi át. Az alkalmazás továbbra is a Firebirdbe ír, a Postfire pedig aszinkron módon továbbítja a változásokat.
 
@@ -141,7 +141,7 @@ One of the scariest questions when modernizing a legacy system is how long it ha
 
 “What if we put Firebird and PostgreSQL in the same cluster?”<br>
 “But those are two different database engines! That’s impossible!”<br>
-“**Hold my beer!**” 🍺
+“**Hold my beer!**”
 
 Enter Postfire. At cutover, PostgreSQL takes over from the Firebird replica. The application keeps writing to Firebird while Postfire asynchronously replays changes into PostgreSQL.
 
